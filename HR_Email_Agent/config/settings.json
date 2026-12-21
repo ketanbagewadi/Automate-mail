@@ -1,0 +1,8 @@
+{
+  "subject": "Application for [Job Role] - [Your Name]",
+  "daily_limit": 25,
+  "min_delay_seconds": 60,
+  "max_delay_seconds": 120,
+  "max_attempts": 3,
+  "retry_base_seconds": 60
+}
